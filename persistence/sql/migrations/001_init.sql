@@ -1,0 +1,1 @@
+-- Migration 001: initial schema. See schema.sql (single source of truth). Apply via sqlite3 db.sqlite < schema.sql

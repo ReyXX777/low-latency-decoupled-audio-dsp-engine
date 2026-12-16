@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "audio": {
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "framesPerBlock": 128,
+    "maxBlock": 512,
+    "format": "float32"
+  },
+  "dsp": {
+    "mixerGain": 0.8,
+    "mixerPan": 0.0,
+    "filterCutoffHz": 12000.0,
+    "filterQ": 0.707,
+    "smootherTimeMs": 5.0
+  },
+  "fault": {
+    "xrunThreshold": 5,
+    "retryBudget": 3,
+    "backoffMs": 50
+  },
+  "security": {
+    "requireAuth": true,
+    "redactTelemetry": true
+  },
+  "telemetry": {
+    "pushTimingAndPeaks": true
+  }
+}

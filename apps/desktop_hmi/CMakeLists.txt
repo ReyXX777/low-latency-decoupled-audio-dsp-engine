@@ -1,0 +1,5 @@
+find_package(Qt6 COMPONENTS Core Widgets Quick REQUIRED)
+qt_add_executable(rae_desktop src/main.cpp src/EngineController.cpp)
+target_include_directories(rae_desktop PRIVATE src ../../engine/orchestrator/include ../../engine/common/include)
+target_link_libraries(rae_desktop PRIVATE Qt6::Core Qt6::Widgets Qt6::Quick rae_orchestrator)
+qt_add_qml_module(rae_desktop URI RaeHmi VERSION 1.0 QML_FILES qml/Main.qml qml/components/TransportBar.qml qml/components/TelemetryPanel.qml)
